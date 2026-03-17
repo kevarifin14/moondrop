@@ -1,0 +1,13 @@
+{
+  "name": "moondrop",
+  "version": "1.0.0",
+  "description": "Bulk airdrop tokens to wallets from a CSV file using MoonPay CLI",
+  "main": "index.js",
+  "scripts": {
+    "drop": "node index.js drop",
+    "preview": "node index.js preview",
+    "status": "node index.js status"
+  },
+  "keywords": ["airdrop", "solana", "moonpay", "cli"],
+  "license": "MIT"
+}
